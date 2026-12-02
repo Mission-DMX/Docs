@@ -68,6 +68,13 @@
             "additionalProperties": {
               "type": "string"
             }
+          },
+          "channel_transitions": {
+            "type": "object",
+            "description": "Optional per-channel transfer-function overrides. Keys are channel names (same set as 'channels'); values are TransferFunction codes. Channels without an entry inherit the step-level default transition picked in the property editor.",
+            "additionalProperties": {
+              "enum": ["edg", "lin", "sig", "e_i", "e_o"]
+            }
           }
         }
       }
