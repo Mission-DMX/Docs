@@ -55,7 +55,7 @@ In case of analog values, the first argument date is set to the value.
 ### Audio Extractor
 
 Audio Extraction Event Sources connect to the specified sound input and perform an FFT based beat analysis on the input.
-For every detected beat, an event (with function set to `0`) is issued.
+For every detected beat, an event (with function set to `0` for a general metronome and `1` for volume gated events) is issued.
 
 !["Configuration of beat extraction event sender"](pictures/beat_extract_event_sender_config.png "Beat Extractor Configuration")
 
