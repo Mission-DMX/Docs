@@ -37,4 +37,4 @@ bankset create "front light dimmers"
 ```
 
 ## See Also
-`select` command for switching slected bankset.
+`select` command for switching selected bankset.

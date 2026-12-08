@@ -49,7 +49,7 @@ For each setting the user chan choose between external input or using a constant
 If this checkbox is enabled, a orresponding number or color parameter input can be selected using the selection bar on the left (`A2`).
 
 If a constant is desired, a color (`A3`) or number (`A4`) can be dialed in.
-Numbers can either be exact (for exampe the number of segments for a specific layer) or relative.
+Numbers can either be exact (for example the number of segments for a specific layer) or relative.
 
 ![Variants of Layers](images/chaser-layer-variant.png "Image displays the controls to modify variants of a selected layer")
 

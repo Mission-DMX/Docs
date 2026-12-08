@@ -27,7 +27,7 @@ Linking fixtures is possible as well.
 Alternatively, a stage file may be shipped without linked fixtures and the task can be done using the property control pane afterwards.
 
 Grouping of stage objects provides the benefit of applying settings to all members at once.
-Selected objects are highlightes in yellow within the view display (3).
+Selected objects are highlighted in yellow within the view display (3).
 
 ## Property Control Pane
 

@@ -5,7 +5,7 @@ layout: default
 # Sequence Replay Filter
 
 The sequencer filter is a filter that reacts on events and applies selected transitions on its output channels if these events occur.
-General ussage is quite simmilar to the [Cue Editor](Cues.md) but transitions may run in parallel and may only affect a subset of available channels.
+General usage is quite similar to the [Cue Editor](Cues.md) but transitions may run in parallel and may only affect a subset of available channels.
 
 ## Configuration
 
@@ -39,13 +39,13 @@ Click the check boxes in order to select them.
 If channels should be added to the selected transition after creation, the `Add Channel to Transition` button can be used to do so.
 
 Linking events is done using the `Link Event` button.
-This will open up a dialog promting for event data:
+This will open up a dialog prompting for event data:
 
 ![Dialog to enter event data](images/sequencer-event-dialog.png "Event Selection Dialog")
 
 The list view (1) displays all currently available event senders.
 Selecting one will automatically fill in the selector data (2).
-It might be advisable to log and rename events prior to event assignment as it's easier for humans to rememeber `snaredrum` instead of `2:15:FF`.
+It might be advisable to log and rename events prior to event assignment as it's easier for humans to remember `snaredrum` instead of `2:15:FF`.
 
 Finally, selected transitions can be removed using the `Remove Transition` button.
 

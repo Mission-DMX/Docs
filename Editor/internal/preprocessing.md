@@ -21,7 +21,7 @@ If a v-filter would like to use a different v-filter, it is responsible for addi
 Finally, the editor resolves the actual output ports of subsequent filters, based on all items in the output data type dictionary.
 
 ## Placement of constants
-The GUI iterates over all left empty inputs of filters and creates constant filters for these ports. It does so by creating one constant per tuple of data type and value, then reuses them for each occurance.
+The GUI iterates over all left empty inputs of filters and creates constant filters for these ports. It does so by creating one constant per tuple of data type and value, then reuses them for each occurrence.
 
 ## Filter optimizations
 The following optimizations are performed:

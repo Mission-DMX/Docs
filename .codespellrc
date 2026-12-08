@@ -1,0 +1,3 @@
+[codespell]
+skip = website/_site,*.css.map,*.svg,*.proto
+ignore-words-list = HSI

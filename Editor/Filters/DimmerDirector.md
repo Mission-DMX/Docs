@@ -55,7 +55,7 @@ The filter can be configured using four tabs (see the next image):
 
 ![Picture displays the global input tab.](images/dimmer_director-settings-global_input_tab.png "Global Inputs Tab")
 
-The gloabl inputs tab configures global mixins and offsets that are applied to all dimmer groups.
+The global inputs tab configures global mixins and offsets that are applied to all dimmer groups.
 A mixin is treated as a multiplication (where `255`, `65535`, and `1.0` are treated as `100%` for their respective data type) of the brightness.
 The offset brightness inputs are added.
 The number of mixin inputs can be controlled using (5) and offsets using (6).

@@ -2,7 +2,7 @@
 title: Arithmetic Filters
 layout: default
 ---
-# Arithmetics
+# Arithmetic
 
 ## MAC filter
 - Type name: `mac`

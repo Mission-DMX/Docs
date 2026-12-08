@@ -42,7 +42,7 @@ Channels that have been accidentally generated (or aren't required anymore) can 
 In this case, a dialog opens up and allows selection of the channels to be removed.
 
 Once channels have been added, the settings panel should be closed and the new output channels of the filter should be connected to their destinations.
-Once this is done, the settings can be reopened and the cues can be programmed (preferrably in live preview mode).
+Once this is done, the settings can be reopened and the cues can be programmed (preferably in live preview mode).
 
 ### Cue Management
 
@@ -57,7 +57,7 @@ Besides renaming, the context menu also allows moving the cue around, duplicatin
 
 ### Using the Timeline Editor
 
-The timeline editor consists out of the channel list and the keyframes (2) that are layed out through their time slots.
+The timeline editor consists out of the channel list and the keyframes (2) that are laid out through their time slots.
 The cursor (3) can be moved by clicking on the time code bar (1) at the top or by turning the control desk jog wheel. The seven segment displays on the control desk display the current time code as well.
 
 By clicking the plus and minus buttons, or by holding the zoom button while simultaneously turning the jog wheel, the time frame (i.e. zoom level) can be changed.

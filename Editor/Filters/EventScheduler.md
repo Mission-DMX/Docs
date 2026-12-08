@@ -5,7 +5,7 @@ layout: default
 # Event Scheduler Filter
 
 The event scheduler is capable of triggering configured output events upon arrival at a configured step.
-Steps can be advanced through incomming trigger events or UI commands.
+Steps can be advanced through incoming trigger events or UI commands.
 Think of a midi sequencer but for show events.
 
 ## Configuration

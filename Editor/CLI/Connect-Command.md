@@ -29,8 +29,8 @@ Furthermore, there is a set of supported filters for the templating available.
 Within iterations, the channel guards can be used to skip connections.
 The following checks are available:
 
- * `smod:<X>` Only allows the connection to be made if the source iteratior modulo `X` yields zero.
- * `dmod:<X>` Only allows the connection to be made if the destination iteratior modulo `X` yields zero.
+ * `smod:<X>` Only allows the connection to be made if the source iterator modulo `X` yields zero.
+ * `dmod:<X>` Only allows the connection to be made if the destination iterator modulo `X` yields zero.
  * `dt:<DT>` Only allows a connection if the channel data type is of type `DT`. Available data types are:
     - `8bit`
     - `16bit`

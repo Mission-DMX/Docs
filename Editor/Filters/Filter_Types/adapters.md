@@ -53,7 +53,7 @@ layout: default
   * `upper_bound_out`: parseable as float, default: `255`
   * `limit_range`: `1` when the boundaries should be hard, otherwise the output could exceed the range if the input does as well
 - GUI update keys: same as initial parameters
-- Note: `lower_bound_in` and `upper_bound_in` cant be the same value
+- Note: `lower_bound_in` and `upper_bound_in` can't be the same value
 
 ## Map a float to an 16 bit value
 - Type name: `map_float_to_16bit`
@@ -73,7 +73,7 @@ layout: default
   The bounds are not really boundaries, so you could exceed the input range for getting values exceeding the output range (if the output range is less then 16bit can handle)
 - initial parameters: None
 - GUI update keys: same as initial parameters
-- Note: `lower_bound_in` and `upper_bound_in` cant be the same value
+- Note: `lower_bound_in` and `upper_bound_in` can't be the same value
 
 ## Map a float range to another float range
 - Type name: `map_float_to_float`
@@ -93,7 +93,7 @@ layout: default
   The bounds are not really boundaries, so you could exceed the input range for getting values exceeding the output range.
 - initial parameters: None
 - GUI update keys: same as initial parameters
-- Note: `lower_bound_in` and `upper_bound_in` cant be the same value
+- Note: `lower_bound_in` and `upper_bound_in` can't be the same value
 
 ## Convert 16 bit to ngn
 - Type name: `16bit_to_bool`
@@ -196,6 +196,6 @@ Note: While technically possible, it is advised to use one output filter per uni
 - Output channels: None
 - Configuration parameters:
   * `universe`: The id of the universe to output to
-  * every other supplied parameter will be parsed in the format `<filter input channel id>`:`<universe channel>` and registered with the output module, where `<universe channel>` is the value and `<filter input channel id>` the key of the parameter. Every supplied input channel id needs to pe avaiable as an 8 bit input channel within the filter mapping.
+  * every other supplied parameter will be parsed in the format `<filter input channel id>`:`<universe channel>` and registered with the output module, where `<universe channel>` is the value and `<filter input channel id>` the key of the parameter. Every supplied input channel id needs to pe available as an 8 bit input channel within the filter mapping.
 - initial parameters: None
 - GUI update keys: None

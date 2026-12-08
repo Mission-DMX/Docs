@@ -5,9 +5,9 @@ layout: default
 # Fish real time update cycle
 
 ## Components
-Fish constists out of the following components:
+Fish consists out of the following components:
  * I/O update module: Runs a libev event loop for network / ArtNet traffic as well as IPC and FPGA communication
- * Cycle module that loads the correct execution engine (direct or filter), executes it and triggeres the output of new packages
+ * Cycle module that loads the correct execution engine (direct or filter), executes it and triggers the output of new packages
  * On demand module that loads filter sets from a given project file
 
 ## Update cycle

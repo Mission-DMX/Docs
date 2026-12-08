@@ -14,7 +14,7 @@ The **showctl** command is used to manage show files and control scene selection
 |------------|-------------|
 | **commit** | Commit the current show file state. Optionally load the default scene after committing. |
 | **load** | Load a `.show` file from a specified path. |
-| **select-scene** | Switch to a specific scene in the actived show. |
+| **select-scene** | Switch to a specific scene in the activated show. |
 | **filtermsg** | Send an update to a filter associated with a scene. |
 | **readymode** | Control ready‑mode actions such as enable, abort, commit, or query. |
 {: .table .table-striped}

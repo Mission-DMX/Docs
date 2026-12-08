@@ -22,7 +22,7 @@ Either the target sender id (`-i` or `--sender_id`) needs to be provided, or the
 A target function can be specified with `--function`, defaulting to zero.
 
 By setting `--type` to `single`, `start` or `release` reoccuring events can be scheduled.
-By default, inserted events are single ocasion events.
+By default, inserted events are single occasion events.
 
 Arguments can be appended using the `--args` flag.
 

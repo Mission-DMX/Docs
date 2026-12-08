@@ -20,16 +20,16 @@ layout: default
  - Configuration parameters:
    * `default_cue`: The cue to play at scene enter or -1
    * `mapping`: The type as `8bit`, `16bit`,`float` or `color` of the channels behind the name of the channel and `:` divided by `;`
-      * Example: `wash_x_pos:float;wash_y_pos:float;wash_dimmer:8bit;wash_color:color`
-   * `end_handling`: The handling at the end of the cuelist
-      * `hold` for holding the values of the last frame
-      * `start_again` starting the cue again
-   * `persistence`: If this is set to `true`, the filter will remember his state between scene switches or show file updates.
-   * `cuelist`: The cues and their frames:
-      * Each cue is divided by `$` and has a list of timestamp_configurations (divided by `|`) with its frames and then a handling for the end and a setting for the repeated play event (each seperated by `#`)
-        * `timestamp_configuration`: beginning with the `timestamp` of type `double` (given in seconds) a seperator `:` and a list of frames for each channel divided by `&`
-          * `frame`: string and transition type (how to get to this frame) separated by `@`
-            * `color`: hue, saturation,iluminance as `double` divided by `,`
+       * Example: `wash_x_pos:float;wash_y_pos:float;wash_dimmer:8bit;wash_color:color`
+    * `end_handling`: The handling at the end of the cuelist
+       * `hold` for holding the values of the last frame
+       * `start_again` starting the cue again
+    * `persistence`: If this is set to `true`, the filter will remember his state between scene switches or show file updates.
+    * `cuelist`: The cues and their frames:
+       * Each cue is divided by `$` and has a list of timestamp_configurations (divided by `|`) with its frames and then a handling for the end and a setting for the repeated play event (each separated by `#`)
+         * `timestamp_configuration`: beginning with the `timestamp` of type `double` (given in seconds) a separator `:` and a list of frames for each channel divided by `&`
+           * `frame`: string and transition type (how to get to this frame) separated by `@`
+             * `color`: hue, saturation, illuminance as `double` divided by `,`
             * `transition_type`:
               * `edg` : edge
               * `lin` : linear
@@ -41,7 +41,7 @@ layout: default
           * `start_again` starting the cue again
           * `next_cue` starting the next cue again
         * handling at repeated `play` event:
-          * `do_nothing` run the cue as the event has not occured
+          * `do_nothing` run the cue as the event has not occurred
           * `restart` starting the cue again
       * Example: 2 cues in the cuelist, with 2 frames in each cue.
       `0:0.5@edg&0.5@edg&0@edg&0,1,1@edg|3:0.5@edg&0.5@edg&240@e_i&0,1,1@edg#hold#restart$1:0.6@lin&0.45@lin&255@lin&120,1,1@e_o|4:0.6@edg&0.45@edg&0@lin&240,1,0@sig#next_cue#do_nothing`
@@ -58,7 +58,7 @@ layout: default
     * Messagetype: `update_parameter`
     * filter_id: id of the cue filter
     * parameter_key: `actual_state`
-    * parameter_value: following values seperated with `;`
+    * parameter_value: following values separated with `;`
       * running_state: `stop`, `play`, `pause` or `error`
       * active_cue: the number (zero indexed) of the current cue running
       * time: the time already passed of the current cue
@@ -131,8 +131,8 @@ A chaser is a filter to generate color effects for multiple color outputs.
     - `gaussian_curve_on_mask`: Draw a gaussian curve on the alpha mask using the first number parameter as position, the second as width and the third as height.
     - `invert_color`: Takes no parameters and inverts the color values.
     - `invert_mask`: Takes no parameters and inverts the mask.
-    - `close_to_center`: Applys a pattern on the mask that travels from the edges to the center. Accepted number parameters are the update speed, decay rate and mask application intensity.
-    - `open_from_center`: Applys a pattern on the mask that travels from the center to the edges. Accepted number parameters are the update speed, decay rate and mask application intensity.
+    - `close_to_center`: Applies a pattern on the mask that travels from the edges to the center. Accepted number parameters are the update speed, decay rate and mask application intensity.
+    - `open_from_center`: Applies a pattern on the mask that travels from the center to the edges. Accepted number parameters are the update speed, decay rate and mask application intensity.
     - `segwave__DIR` where `DIR` is either `fwd` or `rev`: This layer generates a segmented waves on the mask in the specified direction. Accepted number parameters are the update speed, decay rate, the number of waves and mask application intensity.
     - `wave__DIR` where `DIR` is either `fwd` or `rev`: This layer generates a decaing wave on the mask in the specified direction. Accepted number parameters are the update speed, decay rate, the number of waves and mask application intensity.
 

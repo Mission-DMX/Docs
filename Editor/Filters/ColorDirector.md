@@ -4,7 +4,7 @@ layout: default
 ---
 # Color Director Filter
 
-A color director applies a color palette on definied output groups.
+A color director applies a color palette on defined output groups.
 
 ## Configuration
 

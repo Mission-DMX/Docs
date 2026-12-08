@@ -53,18 +53,18 @@ A general introduction to constants is given [here](Constants.md).
 | [Dimmer Brightness Mixin](VirtualFilter/brightness_mixin.md) | Mix two numerical brightness values | 
 {: .table .table-striped}
 
-## Arithmetics
+## Arithmetic
 
 | Filter | Description |
 |--------|-------|
-| [MAC filter](Filter_Types/arithmetics.md#MAC-filter)
-| [float to 16bit](Filter_Types/arithmetics.md#float-to-16bit)
-| [float to 8bit](Filter_Types/arithmetics.md#float-to-8bit)
-| [round float](Filter_Types/arithmetics.md#round-float)
-| [logarithm](Filter_Types/arithmetics.md#logarithm)
-| [exponential](Filter_Types/arithmetics.md#exponential)
-| [minimum](Filter_Types/arithmetics.md#minimum)
-| [maximum](Filter_Types/arithmetics.md#maximum)
+| [MAC filter](Filter_Types/arithmetic.md#MAC-filter)
+| [float to 16bit](Filter_Types/arithmetic.md#float-to-16bit)
+| [float to 8bit](Filter_Types/arithmetic.md#float-to-8bit)
+| [round float](Filter_Types/arithmetic.md#round-float)
+| [logarithm](Filter_Types/arithmetic.md#logarithm)
+| [exponential](Filter_Types/arithmetic.md#exponential)
+| [minimum](Filter_Types/arithmetic.md#minimum)
+| [maximum](Filter_Types/arithmetic.md#maximum)
 {: .table .table-striped}
 
 ## Trigonometric

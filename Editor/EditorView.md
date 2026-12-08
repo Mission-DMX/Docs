@@ -22,12 +22,12 @@ The editor consists out of four primary widgets.
 ## Show browser
 
 The show browser allows you to navigate the content of the show file.
-It provides gloabal show content (`Show`), access to fixtures, sorted by universes (`Universes`) and content of the current scene (`Current Scene`).
+It provides global show content (`Show`), access to fixtures, sorted by universes (`Universes`) and content of the current scene (`Current Scene`).
 
 ### Global Structure
 
 The show file is structured by global items, such as scenes, macros, event mapping and media objects.
-Within global objects a hirachy exists.
+Within global objects a hierarchy exists.
 Most notably, scenes are structured by their contained filter pages, UI pages as well as their fader banks.
 
 <center>
@@ -100,7 +100,7 @@ As time of this writing, the following widgets can be used:
 
  * _Auto Tracker_ A widget to control the auto tracker virtual filter. It allows selecting the persons to be tracked on stage.
  * _Button Array_ An array of buttons that displays configured buttons. Clicking a button allows updating a constant based on the configured content.
- * _Button Array with Submit_ Basically, this provides the same functionality as the one above. However it only applys the selected values once the user issues submit or the commit action from an attached X-Touch.
+ * _Button Array with Submit_ Basically, this provides the same functionality as the one above. However it only applies the selected values once the user issues submit or the commit action from an attached X-Touch.
  * _Color Picker_ Provides a color picker to input colors for various use cases.
  * _Cue Control_ Provides a widget to control a cue filter.
  * _Sequence Listing_ Provides a widget to inspect and control a sequencer filter.
@@ -156,7 +156,7 @@ Keep in mind that inlining, especially larger assets, will slow down saving and 
 
 ### Scene Default editor
 A scene has default DMX values for the universe that are applied upon switching to the scene.
-They can be edited using this editor page, simmilar to the live console.
+They can be edited using this editor page, similar to the live console.
 
 This editor allows you to set them.
 Basically, this is editor page behaves like the quick console mode, except that it does not allow you to map channels to faders in order to prevent accidents and confusion.
