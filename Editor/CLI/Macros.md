@@ -14,7 +14,7 @@ Existing macros are listed below and can be renamed by double clicking or select
 The right hand side of the editor allows editing of the content of the selected macro.
 The insert buttons on top of the text editor open up dialogs to automatically insert commands based on the show file content.
 
-Macros can be executed by clicking the button in the window, by calling `exec <macro id>` from any CLI contenxt or by assigning a trigger to them.
+Macros can be executed by clicking the button in the window, by calling `macro exec <macro id>` from any CLI contenxt or by assigning a trigger to them.
 A common use case are macro buttons from the show UI.
 Existing triggers associated with the current macro are listed below the `Add Trigger` button.
 The following trigger conditions are available at time of writing:
