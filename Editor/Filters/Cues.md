@@ -191,10 +191,10 @@ When a new fixture is added later and cues already exist, the filter copies the 
 
 ![Property-cue editor](images/prop-cue-editor.png)
 
- * (1) The cue table lists every cue in order with its name and step count. Double-click a Name cell to rename a cue in place.
+ * (1) The cue table lists every cue in order with its name and step count. Double-click a Name cell to rename a cue in place, or right-click a row for the `Rename Cue` / `Duplicate` / `Move Up` / `Move Down` / `Delete` menu.
  * (2) The buttons below manage cues and steps: `Add cue`, `Delete cue`, `↑ Cue`, `↓ Cue`, `Add step`, `Delete step`, `↑ Step`, `↓ Step`. You cannot delete the last remaining step of a cue.
  * (3) The General settings group modifies the behaviour of the whole filter and of the current selected cue — see [General Settings](#general-settings) below.
- * (4) `Configure fixtures…` re-opens the wizard. `Start preview` reloads the show into live preview mode. `Play` / `Rewind` drive playback while preview is active — see [Live Preview](#live-preview-1) below.
+ * (4) `Configure fixtures…` re-opens the wizard. `Start preview` reloads the show into live preview mode. `Play` / `Rewind` drive playback while preview is active - see [Live Preview](#live-preview-1) below. `Cancel` clears assignments on the current selection (two-step; see below). `Save as new cue` appends a new cue derived from the current selection.
  * (5) The step and fixture tree lists the steps of the current selected cue with their children.
  * (6) The property pane below the tree is where you dial in the per-property values.
 
@@ -253,6 +253,22 @@ The on-screen `Play` / `Pause` and `Rewind` buttons start, toggle and reset play
 Playback follows the row you have selected in the cue table and the step tree, so pressing `Play` always drops you in at the right place for the edit you are working on.
 `Stop preview` (or closing the editor) reverts the show to its live configuration.
 
+#### Cancel
+
+`Cancel` clears assignments on the current selection progressively:
+
+ * The first press drops only the assignment of the currently active property tab (the one you are looking at) on the currently selected fixture, group or step.
+ * A second press *in the same context* drops every property assignment on the primary selection — useful for wiping a fixture row (or a whole step) back to the compiler's defaults in one follow-up click.
+ * Any other action — changing step, changing fixture row, switching property tab, re-selecting the cue — resets the counter, so the next `Cancel` starts over as a first press.
+
+#### Save as new cue
+
+`Save as new cue` appends a brand-new cue to the list, built from the current selection:
+
+ * If a **step row** is selected, the entire step (name, duration, fade-in and every per-node assignment) is deep-copied into the new cue's single step.
+ * If one or more **fixture / group rows** are selected under a step, the picked buckets are merged and promoted to the new step's step-level (`""`) assignment, so the new cue applies the selected look to every child of its own (empty) selection. When the selection picks the same property across multiple fixtures, the later entry wins.
+ * The new cue's step inherits the source step's timings; its name gets a ` (new)` suffix so you can tell it apart from the original.
+
 ### X-Touch Integration
 
 While preview mode is active and an X-Touch is attached, the console drives the editor directly.
@@ -270,6 +286,8 @@ The Property Cue Filter adds the following bindings while the editor is in previ
  * `Up` / `Down` arrows — move the fixture-selection cursor inside the current step (or the step cursor while `GOTO` is held).
  * `Left` / `Right` arrows — collapse / expand the current step row (or cycle through enabled property tabs while `ALT` is held).
  * `ENTER` — applies the currently visible property editor. The LED blinks when there are unsaved edits and goes solid after you apply.
+ * `CANCEL` — mirrors the on-screen `Cancel` button (two-step clear; see [Cancel](#cancel) above). LED is solid while preview is active.
+ * `SHIFT` — mirrors the on-screen `Save as new cue` button. The global `SAVE` key keeps its show-file-save meaning and is deliberately not re-purposed by this editor. `SHIFT`'s LED is solid while preview is active.
  * Faders — the currently linked bank set is rebuilt whenever the selection changes. Each fader is wired to a sub-channel of the active property for the currently selected fixture(s); moving a fader writes straight into the model (debounced so a burst of hardware updates only restarts the preview thread once) and the preview thread picks the change up on the next frame.
 
 The seven-segment display shows the current preview time code within the active cue, same as for the channel-based cue filter.
