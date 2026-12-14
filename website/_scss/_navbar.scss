@@ -24,6 +24,22 @@
   display: none;
 }
 
+.navbar-toggle-checkbox {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
+
+#nav-toggle:checked ~ .main-nav {
+  display: block;
+}
+
 .nav-links {
   text-decoration: none;
   font-weight: 700;
@@ -82,7 +98,8 @@
         & .dash-nav {
           padding: 20px 0;
         }
-        .navbar-toggle {
+        .navbar-toggle,
+        .navbar-toggle-checkbox {
               display: none;
         }
         .logo {
