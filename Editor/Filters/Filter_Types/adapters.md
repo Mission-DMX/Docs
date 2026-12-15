@@ -4,6 +4,10 @@ layout: default
 ---
 # Adapters
 
+> The [8-bit / 16-bit to float range adapter vFilters](../VirtualFilter/FloatRangeAdapters.md) wrap the
+> `filter_8bit_to_float` / `filter_16bit_to_float` -> `map_float_to_float` chain into a single node and
+> are the preferred way to remap a raw DMX byte / word to a float interval in a scene.
+
 ## Split 16 bit unsigned ints to two 8 bit unsigned ints
 - Type name: `16bit_to_dual_byte`
 - Type id: `8`

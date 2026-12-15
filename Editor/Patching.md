@@ -51,5 +51,14 @@ A hint regarding the input format is shown next to the corresponding text box. T
 
 The software will automatically check for collisions and won't allow you to patch invalid fixture layouts.
 
+## Driving a patched fixture from a scene
+
+Once a fixture is patched, the recommended way to drive it from a scene is the
+[Universe vFilter](Filters/VirtualFilter/UniverseVFilter.md). It gives you a single node
+that exposes one input per logical control the fixture offers (dimmer, pan, tilt,
+colour, …) and handles the DMX channel layout for you. The fastest way to add one is
+to double-click the fixture in the *Fixtures* tree of the Show Browser — a bound
+Universe vFilter is created on the currently open filter page.
+
 ## Creating curstom fixtures
 TODO explain the online editor and fixture library
